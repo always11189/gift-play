@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "一纸心意 · 礼物包装小游戏",
+  "short_name": "一纸心意",
+  "lang": "zh-CN",
+  "display": "standalone",
+  "theme_color": "#f5e6d3",
+  "background_color": "#f5e6d3",
+  "icons": [
+    {
+      "src": "./paper-192.png?v=3fabe2c6afb4fec1",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "./paper-512.png?v=64d34baf14c46f57",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
